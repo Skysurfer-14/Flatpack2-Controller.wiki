@@ -2,7 +2,7 @@
 ### Programmiertool AVRDUDESS
 [AVRDUDESS Download](https://github.com/ZakKemble/AVRDUDESS/releases/latest/)
 ### USB zu seriell Konverter
-Die Verbindung zum Controller-Board wird mit einem USB zu seriell Konverter hergestellt, z.B. [usb-zu-ttl-uart-modul-cp2102](https://www.roboter-bausatz.de/p/usb-zu-ttl-uart-modul-cp2102).
+Die Verbindung zum Controller-Board wird mit einem USB zu seriell Konverter hergestellt, z.B. [usb-zu-ttl-uart-modul-cp2102](https://www.roboter-bausatz.de/p/usb-zu-ttl-uart-modul-cp2102). Der Controller wird wie folgt mit dem Konverter verbunden. Die Stromversorgung erfolgt durch den Konverter, der Controller sollte dabei vom Flatpack2 getrennt werden.
 | Konverter | Controller |
 |-----------|------------|
 | GND       | GND        |
