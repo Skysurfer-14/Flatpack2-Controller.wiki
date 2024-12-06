@@ -10,6 +10,7 @@ Die Verbindung zum Controller-Board wird mit einem USB zu seriell Konverter herg
 | TXD       | RXD        |
 | RXD *     | TXD        |
 | DTR *     | DTR        |
+
 *) Beim manchen Konvertern, z.B. auch beim oben genannten sind die Bezeichnungen vertauscht.
 ### Programmierung
 Unter **Presets** wird **Arduino Nano (ATmega328P)** ausgewählt. Weiterhin wird die Datei **Firmware.hex** benötigt und unter **Flash** ausgewählt. Der **COM-Port** muss noch evtl. an die tatsächlichen Gegebenheiten angepasst werden. Die Programmierung wird mit **Program!** gestartet.
