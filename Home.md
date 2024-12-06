@@ -7,9 +7,9 @@ Die Verbindung zum Controller-Board wird mit einem USB zu seriell Konverter herg
 |-----------|------------|
 | GND       | GND        |
 | +5V       | +5V        |
-| TXD       | RXD        |
+| TXD *     | RXD        |
 | RXD *     | TXD        |
-| DTR *     | DTR        |
+| DTR       | DTR        |
 
 *) Beim manchen Konvertern, z.B. auch beim oben genannten sind die Bezeichnungen vertauscht.
 ### Programmierung
